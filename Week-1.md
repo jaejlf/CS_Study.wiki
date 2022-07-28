@@ -1,5 +1,3 @@
-<br>
-
 `~ 22.07.31 (일) PM 09:00`
 
 <br>
@@ -16,7 +14,7 @@
 ### jaejlf
 - [x] [프로그래머스 : 디스크 컨트롤러](https://github.com/jaejlf/Algorithm/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/heap2.java)
 - [ ] 프로그래머스 : 이중우선순위큐
-- [ ] 프로그래머스 : K번째수
+- [x] [프로그래머스 : K번째수](https://github.com/jaejlf/Algorithm/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/sort1.java)
 - [ ] 프로그래머스 : 가장 큰 수
 - [ ] 프로그래머스 : H-Index
 
