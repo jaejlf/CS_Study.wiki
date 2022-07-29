@@ -33,7 +33,7 @@
 - [ ] 프로그래머스 : 더 맵게
 - [ ] 프로그래머스 : 디스크 컨트롤러
 - [ ] 프로그래머스 : 이중우선순위큐
-- [x] 프로그래머스 : 기능개발
-- [x] 프로그래머스 : 프린터
+- [x] [프로그래머스 : 기능개발](https://github.com/jihyehann/PS/blob/main/programmers/stack_queue/%EA%B8%B0%EB%8A%A5%EA%B0%9C%EB%B0%9C.cpp)
+- [x] [프로그래머스 : 프린터](https://github.com/jihyehann/PS/blob/main/programmers/stack_queue/%ED%94%84%EB%A6%B0%ED%84%B0.cpp)
 
 <br><br><br>
