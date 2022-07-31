@@ -21,11 +21,11 @@
 <br>
 
 ### bsorinnn
-- [ ] 프로그래머스 : 기능개발
-- [ ] 프로그래머스 : 프린터
-- [ ] 프로그래머스 : 다리를 지나는 트럭
-- [ ] 프로그래머스 : 디스크 컨트롤러
-- [ ] 프로그래머스 : 이중우선순위큐
+- [x] [프로그래머스 : 기능개발](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42586.swift)
+- [x] [프로그래머스 : 프린터](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42587.swift)
+- [x] [프로그래머스 : 다리를 지나는 트럭](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42583.swift)
+- [x] [프로그래머스 : 디스크 컨트롤러](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42627.swift)
+- [x] [프로그래머스 : 이중우선순위큐](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42628.swift)
 
 <br>
 
