@@ -32,7 +32,7 @@
 week | date | study
 :---: | :---: | ---
 [week 1](https://github.com/jaejlf/CS-Study/wiki/Week-1) | 2022-07-31 | Array & ArrayList & LinkedList / 스택(Stack) & 큐(Queue) / 힙(Heap) / 트리(Tree)
-
+[week 2](https://github.com/jaejlf/CS-Study/wiki/Week-2) | 2022-08-07 | 운영체제란 / 프로세스 vs 스레드 / 프로세스 주소 공간 / 인터럽트(Interrupt)
 </body>
 </html>
 
