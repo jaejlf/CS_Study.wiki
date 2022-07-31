@@ -7,10 +7,10 @@
 ## 📚 Topic
 category | study | link 
 :------: | ----- | :---:
-Operating System | 운영체제란 | [go to]()
-Operating System | 프로세스 vs 스레드 | [go to]()
-Operating System | 프로세스 주소 공간 | [go to]()
-Operating System | 인터럽트(Interrupt) | [go to]()
+Operating System | 운영체제란 | [go to](https://github.com/jaejlf/CS-Study/tree/main/Operating%20System/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C%EB%9E%80)
+Operating System | 프로세스 vs 스레드 | [go to](https://github.com/jaejlf/CS-Study/tree/main/Operating%20System/%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%20vs%20%EC%8A%A4%EB%A0%88%EB%93%9C)
+Operating System | 프로세스 주소 공간 | [go to](https://github.com/jaejlf/CS-Study/tree/main/Operating%20System/%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%20%EC%A3%BC%EC%86%8C%20%EA%B3%B5%EA%B0%84)
+Operating System | 인터럽트(Interrupt) | [go to](https://github.com/jaejlf/CS-Study/tree/main/Operating%20System/%EC%9D%B8%ED%84%B0%EB%9F%BD%ED%8A%B8(Interrupt))
 
 <br><br>
 
