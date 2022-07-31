@@ -1,6 +1,10 @@
+```
+🔗 Reference. https://github.com/gyoogle/tech-interview-for-developer
+```
+
 <br>
 
-## Data Structure
+## 💡 Data Structure
 - [x] [Array & ArrayList & LinkedList](https://github.com/jaejlf/CS-Study/tree/main/Data%20Structure/Array%20%26%20ArrayList%20%26%20LinkedList)
 - [x] [스택(Stack) & 큐(Queue)](https://github.com/jaejlf/CS-Study/tree/main/Data%20Structure/%EC%8A%A4%ED%83%9D(Stack)%20%26%20%ED%81%90(Queue))
 - [x] [힙(Heap)](https://github.com/jaejlf/CS-Study/tree/main/Data%20Structure/%ED%9E%99(Heap))
@@ -11,7 +15,7 @@
 
 <br><br>
 
-## Algorithm
+## 💡 Algorithm
 - [ ] 거품 정렬(Bubble Sort)
 - [ ] 선택 정렬(Selection Sort)
 - [ ] 삽입 정렬(Insertion Sort)
@@ -31,7 +35,7 @@
 
 <br><br>
 
-## Database
+## 💡 Database
 - [ ] 키(Key) 정리
 - [ ] SQL - JOIN
 - [ ] SQL Injection
@@ -46,7 +50,7 @@
 
 <br><br>
 
-## Network
+## 💡 Network
 - [ ] OSI 7 계층
 - [ ] TCP 3 way handshake & 4 way handshake
 - [ ] TCP/IP 흐름제어 & 혼잡제어
@@ -60,7 +64,7 @@
 
 <br><br>
 
-## Operating System
+## 💡 Operating System
 - [ ] 운영체제란
 - [ ] 프로세스 vs 스레드
 - [ ] 프로세스 주소 공간
@@ -79,7 +83,7 @@
 
 <br><br>
 
-## Software Engineering
+## 💡 Software Engineering
 - [ ] 클린코드 & 리팩토링 / 클린코드 & 시큐어코딩
 - [ ] TDD(Test Driven Development)
 - [ ] 애자일(Agile) 정리1 / 애자일(Agile) 정리2
@@ -91,7 +95,7 @@
 
 <br><br>
 
-## Computer Architecture
+## 💡 Computer Architecture
 - [ ] 컴퓨터 구조 기초
 - [ ] 컴퓨터의 구성
 - [ ] 중앙처리장치(CPU) 작동 원리
@@ -99,10 +103,3 @@
 - [ ] 고정 소수점 & 부동 소수점
 - [ ] 패리티 비트 & 해밍 코드
 - [ ] ARM 프로세서
-
-<br><br>
-
-## Reference
-https://github.com/gyoogle/tech-interview-for-developer
-
-<br><br><br>
