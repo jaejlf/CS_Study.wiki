@@ -5,7 +5,6 @@
 - [x] [스택(Stack) & 큐(Queue)](https://github.com/jaejlf/CS-Study/tree/main/Data%20Structure/%EC%8A%A4%ED%83%9D(Stack)%20%26%20%ED%81%90(Queue))
 - [x] [힙(Heap)](https://github.com/jaejlf/CS-Study/tree/main/Data%20Structure/%ED%9E%99(Heap))
 - [x] [트리(Tree)](https://github.com/jaejlf/CS-Study/tree/main/Data%20Structure/%ED%8A%B8%EB%A6%AC(Tree))
-- [ ] 이진탐색트리(Binary Search Tree)
 - [ ] 해시(Hash)
 - [ ] 트라이(Trie)
 - [ ] B-Tree & B+Tree
