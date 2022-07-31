@@ -29,7 +29,7 @@
 <html>
 <body>
 
-회차 | 날짜 | 스터디 내용
+week | date | study
 :---: | :---: | ---
 [week 1](https://github.com/jaejlf/CS-Study/wiki/Week-1) | 2022-07-31 | Array & ArrayList & LinkedList / 스택(Stack) & 큐(Queue) / 힙(Heap) / 트리(Tree)
 
