@@ -1,22 +1,42 @@
+```
+👩‍💻 Computer Science + Algorithm Study
+```
+
 <br>
 
-## 스터디 과제
-- CS 토픽 4개에 대해 각자 스터디 후, 해당 폴더에 본인이름.md 파일 업로드
-- 알고리즘 문제풀이 및 인증 (wiki 체크표시 + github 코드 링크)
+## 🎯 스터디 과제
+- CS 토픽 4개에 대해 각자 스터디 후, 지정된 폴더에 `본인이름.md` 파일 업로드
+- 알고리즘 5문제 풀이 및 인증 (문제 : wiki 업로드, 인증 : github 코드 링크)
 
 <br><br>
 
-## 스터디 진행
+## 💎 스터디 진행
 1. 스터디 과제 체크 및 벌금 정산
 2. 토픽별 발표자 선정 & 발표 진행
 3. 질문 공유
-4. 다음주차 CS 토픽 4개 정하기
+4. 다음주차 CS 토픽 4개 정하기 ➡ [Topic List](https://github.com/jaejlf/CS-Study/wiki/Topics)
 
 <br><br>
 
-## 벌금
+## 💰 벌금
 - CS : 토픽당 1000원
 - 알고리즘 : 문제당 1000원
 - 무단결석 : 5000원
 
-<br><br><br>
+<br><br>
+
+## 📑 Log
+<html>
+<body>
+
+회차 | 날짜 | 스터디 내용
+:---: | :---: | ---
+[week 1](https://github.com/jaejlf/CS-Study/wiki/Week-1) | 2022-07-31 | Array & ArrayList & LinkedList / 스택(Stack) & 큐(Queue) / 힙(Heap) / 트리(Tree)
+
+</body>
+</html>
+
+
+
+
+
