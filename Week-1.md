@@ -45,6 +45,6 @@ Data Structure | 트리(Tree) | [go to](https://github.com/jaejlf/CS-Study/tree/
 ### eunjjungg
 - [x] [프로그래머스 : 기능개발](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EA%B8%B0%EB%8A%A5%EA%B0%9C%EB%B0%9C.kt)
 - [x] [프로그래머스 : 없는 숫자 더하기](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EC%97%86%EB%8A%94%20%EC%88%AB%EC%9E%90%20%EB%8D%94%ED%95%98%EA%B8%B0.kt)
-- [ ] 프로그래머스 : 
+- [x] [프로그래머스 : 디스크 컨트롤러](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EB%94%94%EC%8A%A4%ED%81%AC%20%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC.kt)
 - [ ] 프로그래머스 : 
 - [ ] 프로그래머스 : 
