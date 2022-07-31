@@ -5,10 +5,12 @@
 <br>
 
 ## 📚 Topic
-- Array & ArrayList & LinkedList
-- 스택(Stack) & 큐(Queue)
-- 힙(Heap)
-- 트리(Tree)
+category | study | link 
+:------: | ----- | :---:
+Data Structure | Array & ArrayList & LinkedList | [go to](https://github.com/jaejlf/CS-Study/tree/main/Data%20Structure/Array%20%26%20ArrayList%20%26%20LinkedList)
+Data Structure | 스택(Stack) & 큐(Queue) | [go to](https://github.com/jaejlf/CS-Study/tree/main/Data%20Structure/%EC%8A%A4%ED%83%9D(Stack)%20%26%20%ED%81%90(Queue))
+Data Structure | 힙(Heap) | [go to](https://github.com/jaejlf/CS-Study/tree/main/Data%20Structure/%ED%9E%99(Heap))
+Data Structure | 트리(Tree) | [go to](https://github.com/jaejlf/CS-Study/tree/main/Data%20Structure/%ED%8A%B8%EB%A6%AC(Tree))
 
 <br><br>
 
