@@ -25,11 +25,11 @@ Operating System | 인터럽트(Interrupt) | [go to](https://github.com/jaejlf/C
 <br>
 
 ### bsorinnn
-- [ ] -
-- [ ] -
-- [ ] -
-- [ ] -
-- [ ] -
+- [ ] 프로그래머스: 소수 찾기
+- [ ] 프로그래머스: 카펫
+- [ ] 프로그래머스: 가장 큰 수
+- [ ] 프로그래머스: H-Index
+- [ ] 프로그래머스: 위장
 
 <br>
 
