@@ -16,11 +16,11 @@ Operating System | 인터럽트(Interrupt) | [go to](https://github.com/jaejlf/C
 
 ## 👩‍💻 Algorithm
 ### jaejlf
-- [ ] -
-- [ ] -
-- [ ] -
-- [ ] -
-- [ ] -
+- [ ] 프로그래머스 : 모의고사
+- [ ] 프로그래머스 : 소수 찾기
+- [ ] 프로그래머스 : 카펫
+- [ ] 프로그래머스 : N으로 표현
+- [ ] 프로그래머스 : 정수 삼각형
 
 <br>
 
