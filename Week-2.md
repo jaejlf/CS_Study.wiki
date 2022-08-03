@@ -16,8 +16,8 @@ Operating System | 인터럽트(Interrupt) | [go to](https://github.com/jaejlf/C
 
 ## 👩‍💻 Algorithm
 ### jaejlf
-- [ ] 프로그래머스 : 모의고사
-- [ ] 프로그래머스 : 소수 찾기
+- [x] [프로그래머스 : 모의고사](https://github.com/jaejlf/Algorithm/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n42840.java)
+- [x] [프로그래머스 : 소수 찾기](https://github.com/jaejlf/Algorithm/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n42839.java)
 - [ ] 프로그래머스 : 타겟넘버
 - [ ] 프로그래머스 : N으로 표현
 - [ ] 프로그래머스 : 정수 삼각형
