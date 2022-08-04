@@ -34,8 +34,8 @@ Operating System | 인터럽트(Interrupt) | [go to](https://github.com/jaejlf/C
 <br>
 
 ### jihyehann
-- [ ] 프로그래머스: 최소 직사각형
-- [ ] 프로그래머스: 피로도
+- [x] [프로그래머스: 최소 직사각형](https://github.com/jihyehann/PS/blob/main/programmers/Brute-Force/%EC%B5%9C%EC%86%8C%EC%A7%81%EC%82%AC%EA%B0%81%ED%98%95.cpp)
+- [x] [프로그래머스: 피로도](https://github.com/jihyehann/PS/blob/main/programmers/Brute-Force/%ED%94%BC%EB%A1%9C%EB%8F%84.cpp)
 - [ ] 프로그래머스: 전력망을 둘로 나누기
 - [ ] 프로그래머스: 모음사전
 - [ ] 프로그래머스: 게임 맵 최단거리
