@@ -51,10 +51,10 @@
 <br><br>
 
 ## 💡 Network
-- [ ] OSI 7 계층
-- [ ] TCP 3 way handshake & 4 way handshake
-- [ ] TCP/IP 흐름제어 & 혼잡제어
-- [ ] UDP
+- [x] [OSI 7 계층](https://github.com/jaejlf/CS-Study/tree/main/Network/OSI%207%20%EA%B3%84%EC%B8%B5)
+- [x] [TCP 3 way handshake & 4 way handshake](https://github.com/jaejlf/CS-Study/tree/main/Network/TCP%20handshake)
+- [x] [TCP/IP 흐름제어 & 혼잡제어](https://github.com/jaejlf/CS-Study/tree/main/Network/TCP-IP%20%ED%9D%90%EB%A6%84%EC%A0%9C%EC%96%B4%20%26%20%ED%98%BC%EC%9E%A1%EC%A0%9C%EC%96%B4)
+- [x] [UDP](https://github.com/jaejlf/CS-Study/tree/main/Network/UDP)
 - [ ] 대칭키 & 공개키
 - [ ] HTTP & HTTPS
 - [ ] TLS/SSL handshake
