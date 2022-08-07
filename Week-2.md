@@ -25,11 +25,11 @@ Operating System | 인터럽트(Interrupt) | [go to](https://github.com/jaejlf/C
 <br>
 
 ### bsorinnn
-- [ ] 프로그래머스: 소수 찾기
-- [ ] 프로그래머스: 카펫
-- [ ] 프로그래머스: 가장 큰 수
-- [ ] 프로그래머스: H-Index
-- [ ] 프로그래머스: 위장
+- [x] [프로그래머스: 소수 찾기](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/12921.swift)
+- [x] [프로그래머스: 카펫](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42842.swift)
+- [x] [프로그래머스: 가장 큰 수](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42746.swift)
+- [x] [프로그래머스: H-Index](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42747.swift)
+- [x] [프로그래머스: 위장](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42578.swift)
 
 <br>
 
