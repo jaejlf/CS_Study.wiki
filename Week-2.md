@@ -36,9 +36,9 @@ Operating System | 인터럽트(Interrupt) | [go to](https://github.com/jaejlf/C
 ### jihyehann
 - [x] [프로그래머스: 최소 직사각형](https://github.com/jihyehann/PS/blob/main/programmers/Brute-Force/%EC%B5%9C%EC%86%8C%EC%A7%81%EC%82%AC%EA%B0%81%ED%98%95.cpp)
 - [x] [프로그래머스: 피로도](https://github.com/jihyehann/PS/blob/main/programmers/Brute-Force/%ED%94%BC%EB%A1%9C%EB%8F%84.cpp)
-- [ ] 프로그래머스: 전력망을 둘로 나누기
-- [ ] 프로그래머스: 모음사전
-- [ ] 프로그래머스: 게임 맵 최단거리
+- [x] [프로그래머스: 전력망을 둘로 나누기](https://github.com/jihyehann/PS/blob/main/programmers/Brute-Force/%EC%A0%84%EB%A0%A5%EB%A7%9D%EC%9D%84_%EB%91%98%EB%A1%9C_%EB%82%98%EB%88%84%EA%B8%B0.cpp)
+- [x] [프로그래머스: 모음사전](https://github.com/jihyehann/PS/blob/main/programmers/Brute-Force/%EB%AA%A8%EC%9D%8C%EC%82%AC%EC%A0%84.cpp)
+- [x] [프로그래머스: 게임 맵 최단거리](https://github.com/jihyehann/PS/blob/main/programmers/DFS%26BFS/%EA%B2%8C%EC%9E%84_%EB%A7%B5_%EC%B5%9C%EB%8B%A8%EA%B1%B0%EB%A6%AC.cpp)
 
 <br>
 
