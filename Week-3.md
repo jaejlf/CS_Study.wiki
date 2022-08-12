@@ -16,8 +16,8 @@ Network | UDP | [go to](https://github.com/jaejlf/CS-Study/tree/main/Network/UDP
 
 ## 👩‍💻 Algorithm
 ### jaejlf
-- [ ] 프로그래머스 : 카펫
-- [ ] 프로그래머스 : 피로도
+- [x] [프로그래머스 : 카펫](https://github.com/jaejlf/Algorithm/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n42842.java)
+- [x] [프로그래머스 : 피로도](https://github.com/jaejlf/Algorithm/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n87946.java)
 - [ ] 프로그래머스 : 전력망으로 둘로 나누기
 - [ ] 프로그래머스 : 최소 직사각형
 - [ ] 프로그래머스 : 모음사전
