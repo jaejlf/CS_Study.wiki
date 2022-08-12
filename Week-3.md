@@ -25,11 +25,11 @@ Network | UDP | [go to](https://github.com/jaejlf/CS-Study/tree/main/Network/UDP
 <br>
 
 ### bsorinnn
-- [ ] -
-- [ ] -
-- [ ] -
-- [ ] -
-- [ ] -
+- [ ] 프로그래머스 : 피로도
+- [ ] 프로그래머스 : 조이 스틱
+- [ ] 프로그래머스 : 큰 수 만들기
+- [ ] 프로그래머스 : 타겟 넘버
+- [ ] 프로그래머스 : 주차 요금 계산
 
 <br>
 
