@@ -25,11 +25,11 @@ Network | UDP | [go to](https://github.com/jaejlf/CS-Study/tree/main/Network/UDP
 <br>
 
 ### bsorinnn
-- [ ] 프로그래머스 : 피로도
-- [ ] 프로그래머스 : 조이 스틱
-- [ ] 프로그래머스 : 큰 수 만들기
-- [ ] 프로그래머스 : 타겟 넘버
-- [ ] 프로그래머스 : 주차 요금 계산
+- [x] [프로그래머스 : 피로도](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/87946.swift)
+- [x] [프로그래머스 : 조이 스틱](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42860.swift)
+- [x] [프로그래머스 : 큰 수 만들기] (https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42883.swift)
+- [x] [프로그래머스 : 타겟 넘버] (https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/43165.swift)
+- [] 프로그래머스 : 주차 요금 계산
 
 <br>
 
