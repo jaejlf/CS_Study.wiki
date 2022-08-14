@@ -46,5 +46,5 @@ Network | UDP | [go to](https://github.com/jaejlf/CS-Study/tree/main/Network/UDP
 - [x] [프로그래머스: 괄호 변환](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EA%B4%84%ED%98%B8%20%EB%B3%80%ED%99%98.kt)
 - [x] [프로그래머스: 가장 큰 수](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EA%B0%80%EC%9E%A5%20%ED%81%B0%20%EC%88%98.kt)
 - [x] [프로그래머스: 모의고사](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EB%AA%A8%EC%9D%98%EA%B3%A0%EC%82%AC.kt)
-- [ ] [프로그래머스: ]()
-- [ ] [프로그래머스: ]()
+- [ ] 프로그래머스:
+- [ ] 프로그래머스:
