@@ -35,9 +35,9 @@ Network | UDP | [go to](https://github.com/jaejlf/CS-Study/tree/main/Network/UDP
 
 ### jihyehann
 - [x] [프로그래머스: 아이템 줍기](https://github.com/jihyehann/PS/blob/main/programmers/DFS%26BFS/%EC%95%84%EC%9D%B4%ED%85%9C_%EC%A4%8D%EA%B8%B0.cpp)
-- [x] [프로그래머스: K번째 수]()
-- [x] [프로그래머스: 가장 큰 수]()
-- [x] [프로그래머스: H-Index]()
+- [x] [프로그래머스: K번째 수](https://github.com/jihyehann/PS/blob/main/programmers/sort/K%EB%B2%88%EC%A7%B8%EC%88%98.cpp)
+- [x] [프로그래머스: 가장 큰 수](https://github.com/jihyehann/PS/blob/main/programmers/sort/%EA%B0%80%EC%9E%A5_%ED%81%B0_%EC%88%98.cpp)
+- [x] [프로그래머스: H-Index](https://github.com/jihyehann/PS/blob/main/programmers/sort/H-Index.cpp)
 - [ ] [프로그래머스: ]()
 
 <br>
