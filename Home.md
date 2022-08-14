@@ -33,7 +33,8 @@ week | date | study
 :---: | :---: | ---
 [week 1](https://github.com/jaejlf/CS-Study/wiki/Week-1) | 2022-07-31 | Array & ArrayList & LinkedList / 스택(Stack) & 큐(Queue) / 힙(Heap) / 트리(Tree)
 [week 2](https://github.com/jaejlf/CS-Study/wiki/Week-2) | 2022-08-07 | 운영체제란 / 프로세스 vs 스레드 / 프로세스 주소 공간 / 인터럽트(Interrupt)
-[week 3](https://github.com/jaejlf/CS-Study/wiki/Week-3) | 2022-08-07 | OSI 7 계층 / TCP 3 way handshake & 4 way handshake / TCP/IP 흐름제어 & 혼잡제어 / UDP
+[week 3](https://github.com/jaejlf/CS-Study/wiki/Week-3) | 2022-08-14 | OSI 7 계층 / TCP 3 way handshake & 4 way handshake / TCP/IP 흐름제어 & 혼잡제어 / UDP
+[week 4](https://github.com/jaejlf/CS-Study/wiki/Week-4) | 2022-08-21 | 키(Key) 정리 / SQL - JOIN / SQL Injection / SQL vs NoSQL / 정규화(Nomalization)
 </body>
 </html>
 
