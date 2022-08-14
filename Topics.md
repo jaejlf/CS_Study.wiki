@@ -36,11 +36,11 @@
 <br><br>
 
 ## 💡 Database
-- [ ] 키(Key) 정리
-- [ ] SQL - JOIN
-- [ ] SQL Injection
-- [ ] SQL vs NoSQL
-- [ ] 정규화(Nomalization)
+- [x] [키(Key) 정리](https://github.com/jaejlf/CS-Study/tree/main/Database/%ED%82%A4(Key)%20%EC%A0%95%EB%A6%AC)
+- [x] [SQL - JOIN](https://github.com/jaejlf/CS-Study/tree/main/Database/SQL%20JOIN)
+- [x] [SQL Injection](https://github.com/jaejlf/CS-Study/tree/main/Database/SQL%20Injection)
+- [x] [SQL vs NoSQL](https://github.com/jaejlf/CS-Study/tree/main/Database/SQL%20vs%20NoSQL)
+- [x] [정규화(Nomalization)](https://github.com/jaejlf/CS-Study/tree/main/Database/%EC%A0%95%EA%B7%9C%ED%99%94(Nomalization))
 - [ ] 이상(Anomaly)
 - [ ] 인덱스(INDEX)
 - [ ] 트랜잭션(Transaction)
