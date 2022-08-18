@@ -35,7 +35,7 @@ Database | 정규화(Nomalization) | [go to](https://github.com/jaejlf/CS-Study/
 <br>
 
 ### jihyehann
-- [ ] -
+- [x] [프로그래머스 : 교점에 별 만들기](https://github.com/jihyehann/PS/blob/main/programmers/weekly_challenges/%EA%B5%90%EC%A0%90%EC%97%90_%EB%B3%84_%EB%A7%8C%EB%93%A4%EA%B8%B0.java)
 - [ ] -
 - [ ] -
 - [ ] -
