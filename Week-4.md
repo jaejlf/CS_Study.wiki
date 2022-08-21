@@ -17,11 +17,11 @@ Database | 정규화(Nomalization) | [go to](https://github.com/jaejlf/CS-Study/
 
 ## 👩‍💻 Algorithm
 ### jaejlf
-- [ ] 프로그래머스 : 네트워크
-- [ ] 프로그래머스 : 게임 맵 최단거리
-- [ ] 프로그래머스 : 단어 변환
-- [ ] 프로그래머스 : 아이템 줍기
-- [ ] 프로그래머스 : 동물의 아이디와 이름
+- [x] [프로그래머스 : 네트워크](https://github.com/jaejlf/Algorithm-and-SQL/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n43162.java)
+- [x] [프로그래머스 : 게임 맵 최단거리](https://github.com/jaejlf/Algorithm-and-SQL/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n1844.java)
+- [x] [프로그래머스 : 단어 변환](https://github.com/jaejlf/Algorithm-and-SQL/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n43163.java)
+- [x] [프로그래머스 : 여러 기준으로 정렬하기](https://github.com/jaejlf/Algorithm-and-SQL/blob/main/SQL/pgm59404.sql)
+- [x] [프로그래머스 : 동물의 아이디와 이름](https://github.com/jaejlf/Algorithm-and-SQL/blob/main/SQL/pgm59403.sql)
 
 <br>
 
