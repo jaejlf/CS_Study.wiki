@@ -44,8 +44,8 @@ Database | 정규화(Nomalization) | [go to](https://github.com/jaejlf/CS-Study/
 <br>
 
 ### eunjjungg
-- [x] [프로그래머스 : 카펫]()
-- [x] [프로그래머스 : ]()
-- [x] [프로그래머스 : ]()
-- [x] [프로그래머스 : ]()
-- [x] [프로그래머스 : ]()
+- [x] [프로그래머스 : 카펫]([https://github.com/eunjjungg/Algorithm/blob/main/programmers/카펫.kt](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EC%B9%B4%ED%8E%AB.kt))
+- [x] [프로그래머스 : 괄호 회전하기]([https://github.com/eunjjungg/Algorithm/blob/main/programmers/괄호 회전하기.kt](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EA%B4%84%ED%98%B8%20%ED%9A%8C%EC%A0%84%ED%95%98%EA%B8%B0.kt))
+- [x] [프로그래머스 : 내적]([https://github.com/eunjjungg/Algorithm/blob/main/programmers/내적.kt](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EB%82%B4%EC%A0%81.kt))
+- [x] [프로그래머스 : 실패율]([https://github.com/eunjjungg/Algorithm/blob/main/programmers/실패율.kt](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EC%8B%A4%ED%8C%A8%EC%9C%A8.kt))
+- [x] [프로그래머스 : 모든 레코드 조회하기]([https://github.com/eunjjungg/Algorithm/blob/main/programmers/모든 레코드 조회하기.sql](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EB%AA%A8%EB%93%A0%20%EB%A0%88%EC%BD%94%EB%93%9C%20%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0.sql))
