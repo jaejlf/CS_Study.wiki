@@ -35,7 +35,7 @@ week | category | study
 [week 2](https://github.com/jaejlf/CS-Study/wiki/Week-2) | 운영체제 | 운영체제란 / 프로세스 vs 스레드 / 프로세스 주소 공간 / 인터럽트(Interrupt)
 [week 3](https://github.com/jaejlf/CS-Study/wiki/Week-3) | 네트워크 | OSI 7 계층 / TCP 3 way handshake & 4 way handshake / TCP/IP 흐름제어 & 혼잡제어 / UDP
 [week 4](https://github.com/jaejlf/CS-Study/wiki/Week-4) | 데이터베이스 | 키(Key) 정리 / SQL - JOIN / SQL Injection / SQL vs NoSQL / 정규화(Nomalization)
-[week 5](https://github.com/jaejlf/CS-Study/wiki/Week-5) | 알고리즘 | 거품 정렬(Bubble Sort) / 선택 정렬(Selection Sort) / 삽입 정렬(Insertion Sort) / 퀵 정렬(Quick Sort)
+[week 5](https://github.com/jaejlf/CS-Study/wiki/Week-5) | 알고리즘 | 거품 정렬 / 선택 정렬 / 삽입 정렬 / 퀵 정렬
 </body>
 </html>
 
