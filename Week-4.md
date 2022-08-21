@@ -21,7 +21,7 @@ Database | 정규화(Nomalization) | [go to](https://github.com/jaejlf/CS-Study/
 - [ ] 프로그래머스 : 게임 맵 최단거리
 - [ ] 프로그래머스 : 단어 변환
 - [ ] 프로그래머스 : 아이템 줍기
-- [ ] 프로그래머스 : 여행 경로
+- [ ] 프로그래머스 : 동물의 아이디와 이름
 
 <br>
 
