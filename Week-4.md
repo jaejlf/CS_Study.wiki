@@ -36,8 +36,8 @@ Database | 정규화(Nomalization) | [go to](https://github.com/jaejlf/CS-Study/
 
 ### jihyehann
 - [x] [프로그래머스 : 교점에 별 만들기](https://github.com/jihyehann/PS/blob/main/programmers/weekly_challenges/%EA%B5%90%EC%A0%90%EC%97%90_%EB%B3%84_%EB%A7%8C%EB%93%A4%EA%B8%B0.java)
-- [ ] -
-- [ ] -
+- [x] [프로그래머스 : 신규 아이디 추천](https://github.com/jihyehann/PS/blob/main/programmers/Test/%EC%8B%A0%EA%B7%9C_%EC%95%84%EC%9D%B4%EB%94%94_%EC%B6%94%EC%B2%9C.cpp)
+- [x] [프로그래머스 : N으로 표현](https://github.com/jihyehann/PS/blob/main/programmers/DP/N%EC%9C%BC%EB%A1%9C_%ED%91%9C%ED%98%84.cpp)
 - [ ] -
 - [ ] -
 
