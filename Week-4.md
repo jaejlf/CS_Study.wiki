@@ -44,8 +44,8 @@ Database | 정규화(Nomalization) | [go to](https://github.com/jaejlf/CS-Study/
 <br>
 
 ### eunjjungg
-- [ ] -
-- [ ] -
-- [ ] -
-- [ ] -
-- [ ] -
+- [x] [프로그래머스 : 카펫]()
+- [x] [프로그래머스 : ]()
+- [x] [프로그래머스 : ]()
+- [x] [프로그래머스 : ]()
+- [x] [프로그래머스 : ]()
