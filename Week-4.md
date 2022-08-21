@@ -39,7 +39,7 @@ Database | 정규화(Nomalization) | [go to](https://github.com/jaejlf/CS-Study/
 - [x] [프로그래머스 : 신규 아이디 추천](https://github.com/jihyehann/PS/blob/main/programmers/Test/%EC%8B%A0%EA%B7%9C_%EC%95%84%EC%9D%B4%EB%94%94_%EC%B6%94%EC%B2%9C.cpp)
 - [x] [프로그래머스 : N으로 표현](https://github.com/jihyehann/PS/blob/main/programmers/DP/N%EC%9C%BC%EB%A1%9C_%ED%91%9C%ED%98%84.cpp)
 - [x] [프로그래머스 : 카펫](https://github.com/jihyehann/PS/blob/main/programmers/Brute-Force/%EC%B9%B4%ED%8E%AB.cpp)
-- [ ] -
+- [x] [프로그래머스 : 정수 삼각형](https://github.com/jihyehann/PS/blob/main/programmers/DP/%EC%A0%95%EC%88%98_%EC%82%BC%EA%B0%81%ED%98%95.cpp)
 
 <br>
 
