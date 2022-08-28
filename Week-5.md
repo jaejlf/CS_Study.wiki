@@ -16,11 +16,11 @@ Algorithm | 퀵 정렬(Quick Sort) | [go to](https://github.com/jaejlf/CS-Study/
 
 ## 👩‍💻 Algorithm
 ### jaejlf
-- [ ] 프로그래머스 : 아이템 줍기
-- [ ] 프로그래머스 : 여행경로
-- [ ] 프로그래머스 : 퍼즐 조각 채우기
-- [ ] 프로그래머스 : 상위 n개 레코드
-- [ ] 프로그래머스 : 고양이와 개는 몇 마리 있을까
+- [x] [프로그래머스 : 상위 n개 레코드](https://github.com/jaejlf/Algorithm-and-SQL/blob/main/SQL/pgm59405.sql)
+- [x] [프로그래머스 : 고양이와 개는 몇 마리 있을까](https://github.com/jaejlf/Algorithm-and-SQL/blob/main/SQL/pgm59040.sql)
+- [x] [프로그래머스 : 동명 동물 수 찾기](https://github.com/jaejlf/Algorithm-and-SQL/blob/main/SQL/pgm59041.sql)
+- [x] [프로그래머스 : 입양 시각 구하기 (1)](https://github.com/jaejlf/Algorithm-and-SQL/blob/main/SQL/pgm59412.sql)
+- [x] [프로그래머스 : NULL 처리하기](https://github.com/jaejlf/Algorithm-and-SQL/blob/main/SQL/pgm59410.sql)
 
 <br>
 
