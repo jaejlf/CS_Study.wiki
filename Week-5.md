@@ -34,8 +34,8 @@ Algorithm | 퀵 정렬(Quick Sort) | [go to](https://github.com/jaejlf/CS-Study/
 <br>
 
 ### eunjjungg
-- [ ] -
-- [ ] -
-- [ ] -
+- [x] [프로그래머스 : 짝수와 홀수](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EC%A7%9D%EC%88%98%EC%99%80%20%ED%99%80%EC%88%98.kt)
+- [x] [프로그래머스 : 약수의 합](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EC%95%BD%EC%88%98%EC%9D%98%20%ED%95%A9.kt)
+- [x] [프로그래머스 : 시저 암호](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%EC%8B%9C%EC%A0%80%20%EC%95%94%ED%98%B8.kt)
 - [ ] -
 - [ ] -
