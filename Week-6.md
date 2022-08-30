@@ -28,7 +28,7 @@ Operating System| CPU 스케줄링 | [go to](https://github.com/jaejlf/CS-Study/
 <br>
 
 ### jihyehann
-- [ ] 프로그래머스 : 퍼즐 조각 채우기
+- [x] [프로그래머스 : 퍼즐 조각 채우기](https://github.com/jihyehann/PS/blob/main/programmers/DFS%26BFS/%ED%8D%BC%EC%A6%90_%EC%A1%B0%EA%B0%81_%EC%B1%84%EC%9A%B0%EA%B8%B0.cpp)
 
 <br>
 
