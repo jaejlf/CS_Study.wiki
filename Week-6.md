@@ -20,7 +20,7 @@ Operating System| CPU 스케줄링 | [go to](https://github.com/jaejlf/CS-Study/
 
 <br>
 
-### weisaube(bsorinnn)
+### weisaube
 - [ ] 프로그래머스 : 숫자 문자열과 영단어
 - [ ] 프로그래머스 : 로또의 최고순위와 최저 순위
 - [ ] 프로그래머스 : 모음 사전
