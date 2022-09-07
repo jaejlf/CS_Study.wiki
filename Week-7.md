@@ -25,8 +25,8 @@ Data Structure | B-Tree & B+Tree | [go to](https://github.com/jaejlf/CS-Study/tr
 <br>
 
 ### jihyehann
-- [ ] 프로그래머스 : 순위 검색
-- [ ] 프로그래머스 : 합승 택시 요금
+- [x] [프로그래머스 : 순위 검색](https://github.com/jihyehann/PS/blob/main/programmers/Coding%20Test/%EC%88%9C%EC%9C%84_%EA%B2%80%EC%83%89.cpp)
+- [x] [프로그래머스 : 합승 택시 요금](https://github.com/jihyehann/PS/blob/main/programmers/Coding%20Test/%ED%95%A9%EC%8A%B9_%ED%83%9D%EC%8B%9C_%EC%9A%94%EA%B8%88.cpp)
 
 <br>
 
