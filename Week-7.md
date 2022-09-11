@@ -20,7 +20,7 @@ Data Structure | B-Tree & B+Tree | [go to](https://github.com/jaejlf/CS-Study/tr
 <br>
 
 ### weisaube
-- [ ] 프로그래머스 : 숫자 문자열과 영단어
+- [x] [프로그래머스 : 숫자 문자열과 영단어](https://github.com/weisaube/SwiftAlgorithm/blob/main/Programmers/81301.swift)
 
 <br>
 
