@@ -31,4 +31,4 @@ Data Structure | B-Tree & B+Tree | [go to](https://github.com/jaejlf/CS-Study/tr
 <br>
 
 ### eunjjungg
-- [ ] 프로그래머스 : 타겟 넘버
+- [x] [프로그래머스 : 타겟 넘버](https://github.com/eunjjungg/Algorithm/blob/main/programmers/%ED%83%80%EA%B2%9F%20%EB%84%98%EB%B2%84.kt)
