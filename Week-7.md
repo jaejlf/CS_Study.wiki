@@ -15,7 +15,7 @@ Data Structure | B-Tree & B+Tree | [go to](https://github.com/jaejlf/CS-Study/tr
 
 ## 👩‍💻 Algorithm
 ### jaejlf
-- [ ] 프로그래머스 : 여행경로
+- [x] [프로그래머스 : 여행경로](https://github.com/jaejlf/Algorithm-and-SQL/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n43164.java)
 
 <br>
 
