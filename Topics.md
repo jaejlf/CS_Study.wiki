@@ -55,10 +55,10 @@
 - [x] [TCP 3 way handshake & 4 way handshake](https://github.com/jaejlf/CS-Study/tree/main/Network/TCP%20handshake)
 - [x] [TCP/IP 흐름제어 & 혼잡제어](https://github.com/jaejlf/CS-Study/tree/main/Network/TCP-IP%20%ED%9D%90%EB%A6%84%EC%A0%9C%EC%96%B4%20%26%20%ED%98%BC%EC%9E%A1%EC%A0%9C%EC%96%B4)
 - [x] [UDP](https://github.com/jaejlf/CS-Study/tree/main/Network/UDP)
-- [ ] 대칭키 & 공개키
-- [ ] HTTP & HTTPS
-- [ ] TLS/SSL handshake
-- [ ] 로드 밸런싱(Load Balancing)
+- [x] [대칭키 & 공개키](https://github.com/jaejlf/CS_Study/tree/main/Network/%EB%8C%80%EC%B9%AD%ED%82%A4%20&%20%EA%B3%B5%EA%B0%9C%ED%82%A4)
+- [x] [HTTP & HTTPS](https://github.com/jaejlf/CS_Study/tree/main/Network/HTTP%20&%20HTTPS)
+- [x] [TLS/SSL handshake](https://github.com/jaejlf/CS_Study/tree/main/Network/TLS%20&%20SSL%20handshake)
+- [x] [로드 밸런싱(Load Balancing)](https://github.com/jaejlf/CS_Study/tree/main/Network/%EB%A1%9C%EB%93%9C%20%EB%B0%B8%EB%9F%B0%EC%8B%B1(Load%20Balancing))
 - [ ] Blocking,Non-blocking & Synchronous,Asynchronous
 - [ ] Blocking & Non-Blocking I/O
 
