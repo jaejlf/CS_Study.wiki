@@ -1,0 +1,36 @@
+```
+📅 ~ 22.09.25 (일) PM 09:00
+```
+
+<br>
+
+## 📚 Topic
+category | study | link 
+:------: | ----- | :---:
+Database | 이상(Anomaly) | [go to](https://github.com/jaejlf/CS_Study/tree/main/Database/%EC%9D%B4%EC%83%81(Anomaly))
+Database | 인덱스(INDEX) | [go to](https://github.com/jaejlf/CS_Study/tree/main/Database/%EC%9D%B8%EB%8D%B1%EC%8A%A4(INDEX))
+Database | 트랜잭션(Transaction) | [go to](https://github.com/jaejlf/CS_Study/tree/main/Database/%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98(Transaction))
+Database | 트랜잭션 격리 수준(Transaction Isolation Level) | [go to](https://github.com/jaejlf/CS_Study/tree/main/Database/%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98%20%EA%B2%A9%EB%A6%AC%20%EC%88%98%EC%A4%80(Transaction%20Isolation%20Level))
+
+<br><br>
+
+## 👩‍💻 Algorithm
+### jaejlf
+- [ ] 프로그래머스 : 같은 숫자는 싫어
+
+<br>
+
+### weisaube
+- [ ] 프로그래머스: 신규 아이디 추천
+- [ ] 프로그래머스: 키패드 누르기 
+
+<br>
+
+### jihyehann
+- [ ] 프로그래머스 : 성격 유형 검사하기
+- [ ] 프로그래머스 : 두 큐 합 같게 만들기
+
+<br>
+
+### eunjjungg
+- [ ] -
