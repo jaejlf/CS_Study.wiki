@@ -39,7 +39,7 @@ week | category | study
 [week 6](https://github.com/jaejlf/CS-Study/wiki/Week-6) | 운영체제 | 시스템 콜 / PCB와 Context Switching / IPC(Inter Process Communication) / CPU 스케쥴링
 [week 7](https://github.com/jaejlf/CS-Study/wiki/Week-7) | 자료구조 | 해시(Hash) / 트라이(Trie) / B-Tree & B+Tree
 [week 8](https://github.com/jaejlf/CS_Study/wiki/Week-8) | 네트워크 | 대칭키 & 공개키 / HTTP & HTTPS / TLS & SSL handshake / 로드 밸런싱(Load Balancing)
-[week 9](https://github.com/jaejlf/CS_Study/wiki/Week-9) | 데이터베이스 | 이상(Anomaly) / 인덱스(INDEX) / 트랜잭션(Transaction) / 트랜잭션 격리 수준(Transaction Isolation Level)
+[week 9](https://github.com/jaejlf/CS_Study/wiki/Week-9) | 데이터베이스 | 이상(Anomaly) / 인덱스(INDEX) / 트랜잭션(Transaction) / 트랜잭션 격리 수준
 </body>
 </html>
 
