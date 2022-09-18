@@ -27,6 +27,10 @@ Network | 로드 밸런싱(Load Balancing) | [go to](https://github.com/jaejlf/C
 <br>
 
 ### jihyehann
+- [x] [프로그래머스 : 올바른 괄호](https://github.com/jihyehann/PS/blob/main/programmers/stack_queue/%EC%98%AC%EB%B0%94%EB%A5%B8_%EA%B4%84%ED%98%B8.cpp)
+- [x] [프로그래머스 : 다리를 지나는 트럭](https://github.com/jihyehann/PS/blob/main/programmers/stack_queue/%EB%8B%A4%EB%A6%AC%EB%A5%BC_%EC%A7%80%EB%82%98%EB%8A%94_%ED%8A%B8%EB%9F%AD.cpp)
+- [x] [프로그래머스 : 주식가격](https://github.com/jihyehann/PS/blob/main/programmers/stack_queue/%EC%A3%BC%EC%8B%9D%EA%B0%80%EA%B2%A9.cpp)
+
 
 <br>
 
