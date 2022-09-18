@@ -16,8 +16,8 @@ Network | 로드 밸런싱(Load Balancing) | [go to](https://github.com/jaejlf/C
 
 ## 👩‍💻 Algorithm
 ### jaejlf
-- [ ] 프로그래머스 : 폰켓몬
-- [ ] 프로그래머스 : 올바른 괄호
+- [x] [프로그래머스 : 폰켓몬](https://github.com/jaejlf/Algorithm_and_SQL/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n1845.java)
+- [x] [프로그래머스 : 올바른 괄호](https://github.com/jaejlf/Algorithm_and_SQL/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n12909.java)
 
 <br>
 
