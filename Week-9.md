@@ -33,4 +33,4 @@ Database | 트랜잭션 격리 수준(Transaction Isolation Level) | [go to](htt
 <br>
 
 ### eunjjungg
-- [ ] -
+- [ ] 프로그래머스 : x만큼 간격이 있는 n개의 숫자
