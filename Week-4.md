@@ -26,11 +26,11 @@ Database | 정규화(Nomalization) | [go to](https://github.com/jaejlf/CS-Study/
 <br>
 
 ### bsorinnn
-- [x] [프로그래머스: 성격 유형 검사하기](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/118666.swift)
-- [x] [프로그래머스: 영어 단어 끝말잇기](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/12981.swift)
-- [x] [프로그래머스: 오픈채팅방](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42888.swift)
-- [x] [프로그래머스: 없는 숫자 더하기](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/86051.swift)
-- [x] [프로그래머스: 신고 결과 받기](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/92334.swift)
+- [x] [프로그래머스 : 성격 유형 검사하기](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/118666.swift)
+- [x] [프로그래머스 : 영어 단어 끝말잇기](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/12981.swift)
+- [x] [프로그래머스 : 오픈채팅방](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/42888.swift)
+- [x] [프로그래머스 : 없는 숫자 더하기](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/86051.swift)
+- [x] [프로그래머스 : 신고 결과 받기](https://github.com/bsorinnn/SwiftAlgorithm/blob/main/programmers/92334.swift)
 
 <br>
 
