@@ -27,7 +27,7 @@ Database | 트랜잭션 격리 수준(Transaction Isolation Level) | [go to](htt
 <br>
 
 ### jihyehann
-- [ ] 프로그래머스 : 성격 유형 검사하기
+- [x] [프로그래머스 : 성격 유형 검사하기](https://github.com/jihyehann/PS/blob/main/programmers/Coding%20Test/%EC%84%B1%EA%B2%A9_%EC%9C%A0%ED%98%95_%EA%B2%80%EC%82%AC%ED%95%98%EA%B8%B0.cpp)
 - [ ] 프로그래머스 : 두 큐 합 같게 만들기
 
 <br>
