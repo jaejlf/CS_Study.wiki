@@ -21,7 +21,7 @@ Database | 트랜잭션 격리 수준(Transaction Isolation Level) | [go to](htt
 <br>
 
 ### weisaube
-- [ ] 프로그래머스 : 신규 아이디 추천
+- [x] [프로그래머스 : 신규 아이디 추천](https://github.com/weisaube/SwiftAlgorithm/blob/main/Programmers/72410.swift)
 - [ ] 프로그래머스 : 키패드 누르기 
 
 <br>
