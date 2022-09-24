@@ -16,7 +16,7 @@ Database | 트랜잭션 격리 수준(Transaction Isolation Level) | [go to](htt
 
 ## 👩‍💻 Algorithm
 ### jaejlf
-- [ ] 프로그래머스 : 같은 숫자는 싫어
+- [x] [프로그래머스 : 같은 숫자는 싫어](https://github.com/jaejlf/Algorithm_and_SQL/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n12906.java)
 
 <br>
 
