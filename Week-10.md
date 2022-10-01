@@ -26,7 +26,7 @@ Algorithm | 계수 정렬(Count Sort) | [go to](https://github.com/jaejlf/CS_Stu
 <br>
 
 ### jihyehann
-- [ ] 프로그래머스 : 파괴되지 않은 건물
+- [x] [프로그래머스 : 파괴되지 않은 건물](https://github.com/jihyehann/PS/blob/main/programmers/Coding%20Test/%ED%8C%8C%EA%B4%B4%EB%90%98%EC%A7%80_%EC%95%8A%EC%9D%80_%EA%B1%B4%EB%AC%BC.cpp)
 
 <br>
 
