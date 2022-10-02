@@ -33,4 +33,4 @@ Database | 트랜잭션 격리 수준(Transaction Isolation Level) | [go to](htt
 <br>
 
 ### eunjjungg
-- [ ] 프로그래머스 : x만큼 간격이 있는 n개의 숫자
+- [x] [프로그래머스 : x만큼 간격이 있는 n개의 숫자](https://github.com/eunjjungg/Algorithm/blob/main/programmers/x만큼%20간격이%20있는%20n개의%20숫자.kt)
