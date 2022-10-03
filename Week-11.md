@@ -26,7 +26,7 @@ Operating System | 페이징 & 세그먼테이션 (PDF) | [go to](https://github
 <br>
 
 ### jihyehann
-- [ ] 프로그래머스 : 등산코스 정하기
+- [x] [프로그래머스 : 등산코스 정하기](https://github.com/jihyehann/PS/blob/afe85751c659b17a6241bec40aafc8b7e2e57c5c/programmers/Coding%20Test/%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4_%EC%A0%95%ED%95%98%EA%B8%B0.cpp)
 
 <br>
 
