@@ -31,15 +31,15 @@
 
 week | category | study
 :---: | :---: | ---
-[week 1](https://github.com/jaejlf/CS-Study/wiki/Week-1) | 자료구조 | Array & ArrayList & LinkedList / 스택(Stack) & 큐(Queue) / 힙(Heap) / 트리(Tree)
-[week 2](https://github.com/jaejlf/CS-Study/wiki/Week-2) | 운영체제 | 운영체제란 / 프로세스 vs 스레드 / 프로세스 주소 공간 / 인터럽트(Interrupt)
-[week 3](https://github.com/jaejlf/CS-Study/wiki/Week-3) | 네트워크 | OSI 7 계층 / TCP 3 way handshake & 4 way handshake / TCP/IP 흐름제어 & 혼잡제어 / UDP
-[week 4](https://github.com/jaejlf/CS-Study/wiki/Week-4) | 데이터베이스 | 키(Key) 정리 / SQL - JOIN / SQL Injection / SQL vs NoSQL / 정규화(Nomalization)
-[week 5](https://github.com/jaejlf/CS-Study/wiki/Week-5) | 알고리즘 | 거품 정렬 / 선택 정렬 / 삽입 정렬 / 퀵 정렬
-[week 6](https://github.com/jaejlf/CS-Study/wiki/Week-6) | 운영체제 | 시스템 콜 / PCB와 Context Switching / IPC(Inter Process Communication) / CPU 스케쥴링
-[week 7](https://github.com/jaejlf/CS-Study/wiki/Week-7) | 자료구조 | 해시(Hash) / 트라이(Trie) / B-Tree & B+Tree
-[week 8](https://github.com/jaejlf/CS_Study/wiki/Week-8) | 네트워크 | 대칭키 & 공개키 / HTTP & HTTPS / TLS & SSL handshake / 로드 밸런싱(Load Balancing)
-[week 9](https://github.com/jaejlf/CS_Study/wiki/Week-9) | 데이터베이스 | 이상(Anomaly) / 인덱스(INDEX) / 트랜잭션(Transaction) / 트랜잭션 격리 수준
+[week 1](https://github.com/jaejlf/CS_Study/wiki/Week-01) | 자료구조 | Array & ArrayList & LinkedList / 스택(Stack) & 큐(Queue) / 힙(Heap) / 트리(Tree)
+[week 2](https://github.com/jaejlf/CS-Study/wiki/Week-02) | 운영체제 | 운영체제란 / 프로세스 vs 스레드 / 프로세스 주소 공간 / 인터럽트(Interrupt)
+[week 3](https://github.com/jaejlf/CS-Study/wiki/Week-03) | 네트워크 | OSI 7 계층 / TCP 3 way handshake & 4 way handshake / TCP/IP 흐름제어 & 혼잡제어 / UDP
+[week 4](https://github.com/jaejlf/CS-Study/wiki/Week-04) | 데이터베이스 | 키(Key) 정리 / SQL - JOIN / SQL Injection / SQL vs NoSQL / 정규화(Nomalization)
+[week 5](https://github.com/jaejlf/CS-Study/wiki/Week-05) | 알고리즘 | 거품 정렬 / 선택 정렬 / 삽입 정렬 / 퀵 정렬
+[week 6](https://github.com/jaejlf/CS-Study/wiki/Week-06) | 운영체제 | 시스템 콜 / PCB와 Context Switching / IPC(Inter Process Communication) / CPU 스케쥴링
+[week 7](https://github.com/jaejlf/CS-Study/wiki/Week-07) | 자료구조 | 해시(Hash) / 트라이(Trie) / B-Tree & B+Tree
+[week 8](https://github.com/jaejlf/CS_Study/wiki/Week-08) | 네트워크 | 대칭키 & 공개키 / HTTP & HTTPS / TLS & SSL handshake / 로드 밸런싱(Load Balancing)
+[week 9](https://github.com/jaejlf/CS_Study/wiki/Week-09) | 데이터베이스 | 이상(Anomaly) / 인덱스(INDEX) / 트랜잭션(Transaction) / 트랜잭션 격리 수준
 [week 10](https://github.com/jaejlf/CS_Study/wiki/Week-10) | 알고리즘 | 병합 정렬 / 힙 정렬 / 기수 정렬 / 계수 정렬
 [week 11](https://github.com/jaejlf/CS_Study/wiki/Week-11) | 운영체제 | 데드락 / Race Condition / 세마포어(Semaphore) & 뮤텍스(Mutex) / 페이징 & 세그먼테이션
 </body>
