@@ -41,7 +41,7 @@ week | category | study
 [week 8](https://github.com/jaejlf/CS_Study/wiki/Week-8) | 네트워크 | 대칭키 & 공개키 / HTTP & HTTPS / TLS & SSL handshake / 로드 밸런싱(Load Balancing)
 [week 9](https://github.com/jaejlf/CS_Study/wiki/Week-9) | 데이터베이스 | 이상(Anomaly) / 인덱스(INDEX) / 트랜잭션(Transaction) / 트랜잭션 격리 수준
 [week 10](https://github.com/jaejlf/CS_Study/wiki/Week-10) | 알고리즘 | 병합 정렬 / 힙 정렬 / 기수 정렬 / 계수 정렬
-[week 11](https://github.com/jaejlf/CS_Study/wiki/Week-11) | 운영체제 | 데드락(DeadLock) / Race Condition / 세마포어(Semaphore) & 뮤텍스(Mutex) / 페이징 & 세그먼테이션
+[week 11](https://github.com/jaejlf/CS_Study/wiki/Week-11) | 운영체제 | 데드락 / Race Condition / 세마포어(Semaphore) & 뮤텍스(Mutex) / 페이징 & 세그먼테이션
 </body>
 </html>
 
