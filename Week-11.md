@@ -16,7 +16,7 @@ Operating System | 페이징 & 세그먼테이션 (PDF) | [go to](https://github
 
 ## 👩‍💻 Algorithm
 ### jaejlf
-- [ ] 프로그래머스 : 등굣길 
+- [x] [프로그래머스 : 등굣길](https://github.com/jaejlf/Algorithm_and_SQL/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n42898.java)
 
 <br>
 
