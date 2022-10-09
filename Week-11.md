@@ -21,7 +21,7 @@ Operating System | 페이징 & 세그먼테이션 (PDF) | [go to](https://github
 <br>
 
 ### weisaube
-- [ ] 프로그래머스: 수박수박수박수박수박수?
+- [x] [프로그래머스: 수박수박수박수박수박수?](https://github.com/weisaube/SwiftAlgorithm/blob/main/Programmers/12922.swift)
 
 <br>
 
