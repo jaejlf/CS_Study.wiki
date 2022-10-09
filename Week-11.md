@@ -31,4 +31,4 @@ Operating System | 페이징 & 세그먼테이션 (PDF) | [go to](https://github
 <br>
 
 ### eunjjungg
-- [ ] 프로그래머스 : 서울에서 김서방 찾기
+- [x] [프로그래머스 : 서울에서 김서방 찾기](https://github.com/eunjjungg/Algorithm/blob/main/programmers/서울에서%20김서방%20찾기.kt)
