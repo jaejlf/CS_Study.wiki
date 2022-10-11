@@ -22,7 +22,7 @@ Network | Blocking & Non-Blocking I/O | [go to](https://github.com/jaejlf/CS_Stu
 <br>
 
 ### weisaube
-
+- [ ] 프로그래머스: 이진 변환 반복하기
 
 <br>
 
@@ -31,3 +31,4 @@ Network | Blocking & Non-Blocking I/O | [go to](https://github.com/jaejlf/CS_Stu
 <br>
 
 ### eunjjungg
+- [ ] 프로그래머스 : 정수 내림차순으로 배치하기
