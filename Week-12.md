@@ -27,7 +27,7 @@ Network | Blocking & Non-Blocking I/O | [go to](https://github.com/jaejlf/CS_Stu
 <br>
 
 ### jihyehann
-- [ ] 프로그래머스 : 등굣길
+- [x] [프로그래머스 : 등굣길](https://github.com/jihyehann/PS/blob/main/programmers/DP/%EB%93%B1%EA%B5%A3%EA%B8%B8.cpp)
 
 <br>
 
