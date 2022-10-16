@@ -16,8 +16,8 @@ Network | Blocking & Non-Blocking I/O | [go to](https://github.com/jaejlf/CS_Stu
 
 ## 👩‍💻 Algorithm
 ### jaejlf
-- [ ] 프로그래머스 : 아이템 줍기
-- [ ] 프로그래머스 : 퍼즐 조각 채우기
+- [x] [프로그래머스 : 아이템 줍기](https://github.com/jaejlf/Algorithm_and_SQL/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n87694.java)
+- [x] [프로그래머스 : 퍼즐 조각 채우기](https://github.com/jaejlf/Algorithm_and_SQL/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n84021.java)
 
 <br>
 
