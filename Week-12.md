@@ -22,7 +22,7 @@ Network | Blocking & Non-Blocking I/O | [go to](https://github.com/jaejlf/CS_Stu
 <br>
 
 ### weisaube
-- [ ] 프로그래머스: 이진 변환 반복하기
+- [x] [프로그래머스: 이진 변환 반복하기](https://github.com/weisaube/SwiftAlgorithm/blob/main/Programmers/70129.swift)
 
 <br>
 
