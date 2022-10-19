@@ -26,7 +26,7 @@ Algorithm | 최장 증가 수열(LIS) | [go to](https://github.com/jaejlf/CS_Stu
 <br>
 
 ### jihyehann
-- [ ] 프로그래머스 : 배달
+- [x] [프로그래머스 : 배달](https://github.com/jihyehann/PS/blob/main/programmers/Summer%26Winter%20Coding(~2018)/%EB%B0%B0%EB%8B%AC.cpp)
 
 <br>
 
