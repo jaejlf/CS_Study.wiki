@@ -20,8 +20,8 @@ Algorithm | 최장 증가 수열(LIS) | [go to](https://github.com/jaejlf/CS_Stu
 
 <br>
 
-### bsorinnn
-- [ ] 프로그래머스 : 짝지어 제거하기
+### weisaube
+- [x] [프로그래머스 : 짝지어 제거하기](https://github.com/weisaube/SwiftAlgorithm/blob/main/Programmers/12973.swift)
 
 <br>
 
