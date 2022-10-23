@@ -16,12 +16,12 @@ Algorithm | 최장 증가 수열(LIS) | [go to](https://github.com/jaejlf/CS_Stu
 
 ## 👩‍💻 Algorithm
 ### jaejlf
-- [ ] 프로그래머스 : 체육복
+- [x] [프로그래머스 : 체육복](https://github.com/jaejlf/Algorithm_and_SQL/blob/main/Programmers/%EA%B3%A0%EB%93%9D%EC%A0%90%20Kit/n42862.java)
 
 <br>
 
 ### bsorinnn
-- [ ] 프로그래머스: 짝지어 제거하기
+- [ ] 프로그래머스 : 짝지어 제거하기
 
 <br>
 
