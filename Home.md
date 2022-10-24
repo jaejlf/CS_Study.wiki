@@ -45,6 +45,7 @@ week | category | study
 [week 12](https://github.com/jaejlf/CS_Study/wiki/Week-12) | 데이터베이스 | 저장 프로시저 / 레디스
 |                                                          | 네트워크 | Blocking,Non-blocking & Synchronous,Asynchronous / Blocking & Non-Blocking I/O
 [week 13](https://github.com/jaejlf/CS_Study/wiki/Week-13) | 알고리즘 | 이분 탐색(Binary Search) / 해시 테이블 구현 / DFS & BFS / 최장 증가 수열(LIS)
+[week 14](https://github.com/jaejlf/CS_Study/wiki/Week-14) | 알고리즘 | 최소 공통 조상(LCA) / 동적 계획법 / 다익스트라(Dijkstra) 알고리즘 / 비트마스크(BitMask)
 </body>
 </html>
 
