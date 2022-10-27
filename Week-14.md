@@ -26,6 +26,7 @@ Algorithm | 비트마스크(BitMask) | [go to](https://github.com/jaejlf/CS_Stud
 <br>
 
 ### jihyehann
+- [ ] 백준 : 지름길
 
 <br>
 
