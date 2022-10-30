@@ -31,4 +31,4 @@ Algorithm | 비트마스크(BitMask) | [go to](https://github.com/jaejlf/CS_Stud
 <br>
 
 ### eunjjungg
-- [ ] 프로그래머스: 정수 내림차순으로 배치하기
+- [x] [프로그래머스: 정수 내림차순으로 배치하기](https://github.com/eunjjungg/Algorithm/blob/main/programmers/정수%20내림차순으로%20배치하기.kt)
