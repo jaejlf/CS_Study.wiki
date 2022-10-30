@@ -21,7 +21,7 @@ Algorithm | 비트마스크(BitMask) | [go to](https://github.com/jaejlf/CS_Stud
 <br>
 
 ### weisaube
-- [ ] 프로그래머스: 예상 대진표
+- [x] [프로그래머스: 예상 대진표](https://github.com/weisaube/SwiftAlgorithm/blob/main/Programmers/12973.swift)
 
 <br>
 
