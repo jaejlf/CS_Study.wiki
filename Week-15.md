@@ -23,7 +23,7 @@ Operating System | 파일 시스템 | [go to](github.com/jaejlf/CS_Study/tree/ma
 <br>
 
 ### jihyehann
-
+- [x] [백준 : 지름길](https://github.com/jihyehann/PS/blob/main/%EB%B0%B1%EC%A4%80/Silver/1446.%E2%80%85%EC%A7%80%EB%A6%84%EA%B8%B8/%EC%A7%80%EB%A6%84%EA%B8%B8.cc) 
 <br>
 
 ### eunjjungg
