@@ -19,8 +19,8 @@ Operating System | 파일 시스템 | [go to](github.com/jaejlf/CS_Study/tree/ma
 <br>
 
 ### weisaube
-- [ ] 프로그래머스: 폰켓몬
-- [ ] 프로그래머스: 주차 요금 계산하기
+- [ ] 프로그래머스 : 폰켓몬
+- [ ] 프로그래머스 : 주차 요금 계산하기
 <br>
 
 ### jihyehann
